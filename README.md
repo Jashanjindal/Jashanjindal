@@ -17,5 +17,3 @@ Second-year B.Tech AI & ML student at JECRC University passionate about software
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Jashanjindal&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
