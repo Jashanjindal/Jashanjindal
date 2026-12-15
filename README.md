@@ -1,5 +1,5 @@
 # 💫 About Me:
-Second-year B.Tech AI & ML student at JECRC University passionate about software, creativity, and learning.
+Third-year B.Tech AI & ML student at JECRC University passionate about software, creativity, and learning.
 
 
 ## 🌐 Socials:
